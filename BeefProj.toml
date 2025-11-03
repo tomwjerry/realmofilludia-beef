@@ -1,0 +1,6 @@
+FileVersion = 1
+
+[Project]
+Name = "GLTF"
+TargetType = "BeefLib"
+StartupObject = "RoIBeef.Program"
